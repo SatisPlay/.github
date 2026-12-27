@@ -10,5 +10,6 @@
 - **[Grumble Market](https://satisplay.github.io/grumble-market/)**: run a night market for grumbly monsters and catch the raccoon.
 - **[Yarnlings](https://satisplay.github.io/yarnlings/)**: unwind the yarn in the right order and free the creature inside.
 - **[Sproutlaws](https://satisplay.github.io/sproutlaws/)**: loop your vine to make bare moons bloom, and get home before a rival crosses it.
+- **[Glowpond](https://satisplay.github.io/glowpond/)**: hop from lily pad to lily pad on the beat of 8 original songs.
 
 The games run in the browser, on phones and computers.
