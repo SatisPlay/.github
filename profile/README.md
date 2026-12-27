@@ -2,7 +2,10 @@
 
 ### Play now
 
-- **[Gulpy](https://satisplay.github.io/gulpy/)**: slide a hungry slime, swallow everything, grow huge.
+- **[Gulpy](https://satisplay.github.io/gulpy/)**: slide a hungry slime, dodge the traps, grow huge.
 - **[Mystery Car Wash](https://satisplay.github.io/mystery-car-wash/)**: wash off the mud and find out which car is hiding under it.
+- **[Bonkville](https://satisplay.github.io/bonkville/)**: slingshot a toy car down the street and bonk the giant.
+- **[Egg Express](https://satisplay.github.io/egg-express/)**: draw a road and bring three wobbly eggs home whole.
+- **[Tingle Box](https://satisplay.github.io/tingle-box/)**: open a gift box and play with the touch toy inside.
 
 The games run in the browser, on phones and computers.
