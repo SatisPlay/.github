@@ -8,5 +8,6 @@
 - **[Egg Express](https://satisplay.github.io/egg-express/)**: draw a road and bring three wobbly eggs home whole.
 - **[Tingle Box](https://satisplay.github.io/tingle-box/)**: open a gift box and play with the touch toy inside.
 - **[Grumble Market](https://satisplay.github.io/grumble-market/)**: run a night market for grumbly monsters and catch the raccoon.
+- **[Yarnlings](https://satisplay.github.io/yarnlings/)**: unwind the yarn in the right order and free the creature inside.
 
 The games run in the browser, on phones and computers.
